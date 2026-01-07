@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  /* Premium Restaurant Table Background */
+  background-image: url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.app {
+  width: 75%; 
+  margin: auto;
+  background: rgba(255, 255, 255, 0.95);
+  min-height: 100vh;
+  padding: 0px 40px;
+  box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.5); 
+  position: relative;
+  z-index: 1;
+}
+
+.navbar-profile {
+  position: relative;
+  z-index: 100; 
+}
+
+.nav-profile-dropdown {
+  position: absolute;
+  display: none;
+  right: 0;
+  top: 45px;
+  background-color: #fff2ef;
+  padding: 15px 25px;
+  border-radius: 8px;
+  border: 1px solid tomato;
+  list-style: none;
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+  min-width: 140px;
+}
+
+.navbar-profile:hover .nav-profile-dropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nav-profile-dropdown li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.nav-profile-dropdown li:hover p {
+  color: tomato;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1050px) {
+  .app {
+    width: 85%;
+    padding: 0px 25px;
+  }
+}
+
+@media (max-width: 750px) {
+  .app {
+    width: 100%; 
+    padding: 0px 15px;
+  }
+}
